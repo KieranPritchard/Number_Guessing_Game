@@ -44,4 +44,8 @@ func main() {
 			userNums = append(userNums, userNum)
 		}
 	}
+
+	// Outputs the number and the number of trys guessing
+	fmt.Println("Random number is:", randomNum)
+	fmt.Println("Trys:", trys)
 }
